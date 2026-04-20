@@ -285,7 +285,7 @@ export default function LSeriesOAuthBuilder({ onNavigate }) {
           <div>
             <strong>This tool builds URLs and cURL commands only.</strong> It does not create, modify, or provision API clients. Your API client must already be provisioned with the correct redirect URI before using this tool. To request changes to your API client configuration, contact your Lightspeed partner manager.
             <div style={{ marginTop: "8px", color: "#818cf8" }}>
-              🔒 <strong>Privacy:</strong> All encoding, PKCE generation, and JWT decoding happens entirely in your browser. No credentials, tokens, or data are sent to any server. <a href="https://github.com/trung-ly-ls/kseries-url-oauth-builder" target="_blank" rel="noopener noreferrer" style={{ color: "#a78bfa", textDecoration: "underline" }}>View source on GitHub</a> to verify.
+              🔒 <strong>Privacy:</strong> All encoding, PKCE generation, and JWT decoding happens entirely in your browser. No credentials, tokens, or data are sent to any server. <a href="https://github.com/trungly1/oauth-builder" target="_blank" rel="noopener noreferrer" style={{ color: "#a78bfa", textDecoration: "underline" }}>View source on GitHub</a> to verify.
             </div>
           </div>
         </div>
@@ -365,7 +365,7 @@ export default function LSeriesOAuthBuilder({ onNavigate }) {
             </div>
 
             <div style={styles.section}>
-              <div style={styles.sectionLabel}>Redirect URI <span style={{ ...styles.reqDot, textTransform: "lowercase", fontWeight: 400 }}>required</span></div>
+              <div style={styles.sectionLabel}>Redirect URI <span style={{ ...styles.reqDot, textTransform: "uppercase", fontWeight: 400 }}>required</span></div>
               <input
                 style={styles.input}
                 placeholder="https://your-app.com/oauth/callback"
@@ -557,7 +557,7 @@ export default function LSeriesOAuthBuilder({ onNavigate }) {
           <span style={styles.footerRight}>
             <button onClick={() => onNavigate && onNavigate("k-series")} style={{ ...styles.footerLink, background: "none", border: "none", cursor: "pointer", fontFamily: "inherit", fontSize: "inherit", padding: 0 }}>K-Series Builder →</button>
             {" · "}
-            <a href="https://github.com/trung-ly-ls/kseries-url-oauth-builder" target="_blank" rel="noopener noreferrer" style={styles.footerLink}>GitHub</a>
+            <a href="https://github.com/trungly1/oauth-builder" target="_blank" rel="noopener noreferrer" style={styles.footerLink}>GitHub</a>
             {" · "}
             <a href="https://developers.lightspeedhq.com/resto-api/authentication/authentication" target="_blank" rel="noopener noreferrer" style={styles.footerLink}>Official Docs</a>
             {" · "}
